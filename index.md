@@ -11,5 +11,6 @@ Find the latest game updates below!
   Join the Discord
 </a>
 
-
-- [**Email Us**](mailto:hello@tinyplanet.dev)
+<a href="mailto:hello@tinyplanet.dev" style="display: inline-block; padding: 0.5rem 1rem; background-color: #b5e853; color: black; border-radius: 6px; text-decoration: none; font-weight: bold;">
+  Email Us
+</a>
