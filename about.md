@@ -22,7 +22,7 @@ We like playing Minecraft, Palworld and Cult of the Lamb. We raise chickens in o
 
 
 
-## My name is **Sandy**! 
+## Hi, I'm **Sandy**! 
 
 I am a curious and creative person who loves technology, programming, and Minecraft. I am particularly interested in Java development, Minecraft modding, 3D modelling, and railway systems. I enjoy learning new skills, experimenting with ideas, and working on different projects. My dream is to become a software developer, create my own projects, and maybe start a technology company someday. I believe in learning through experience and following my passions.
 
