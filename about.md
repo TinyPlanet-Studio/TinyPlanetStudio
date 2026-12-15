@@ -20,6 +20,12 @@ We are the Lead Artist of Tiny Planet Studio, we do all the art and concept desi
 
 We like playing Minecraft, Palworld and Cult of the Lamb. We raise chickens in our free time and currently have a flock of three!
 
+
+
+## My name is **Sandy**! 
+
+I am a curious and creative person who loves technology, programming, and Minecraft. I am particularly interested in Java development, Minecraft modding, 3D modelling, and railway systems. I enjoy learning new skills, experimenting with ideas, and working on different projects. My dream is to become a software developer, create my own projects, and maybe start a technology company someday. I believe in learning through experience and following my passions.
+
 ---
 
 
