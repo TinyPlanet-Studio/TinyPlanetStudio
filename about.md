@@ -25,4 +25,4 @@ We like playing Minecraft, Palworld and Cult of the Lamb. We raise chickens in o
 
 ### Connect with Us
 - [**Join the Discord**](https://discord.gg/avF4vUrxSP)
-- [**Email Us**](mailto:tinyplanetstudio@outlook.com)
+- [**Email Us**](mailto:hello@tinyplanet.dev)
